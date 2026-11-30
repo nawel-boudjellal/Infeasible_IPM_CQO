@@ -85,19 +85,20 @@ Number of feasibility iterations: (IterF)
 
 CPU time: measured in seconds.
 
-Primal residual:
+**Primal residual:**
 
 $$
-\left\|Ax-b\right\|
+\|Ax-b\|_2
 $$
 
-
-Dual residual:
+**Dual residual:**
 
 $$
-\left\|Qx+c-A^Ty-s\right\|
+\|Qx+c-A^Ty-s\|_2
 $$
 
-Complementarity norm:
+**Complementarity norm:**
 
-$$\left\|XSe\right\|$$
+$$
+\|XSe\|_2
+$$|$$
